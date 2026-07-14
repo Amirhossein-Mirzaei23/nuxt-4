@@ -6,7 +6,7 @@ A modern, server-side rendered web application for exploring characters, episode
 
 📊 PageSpeed Insights
 
-[🔍 View PageSpeed Report](https://pagespeed.web.dev/analysis/https-resonant-genie-c13bf1-netlify-app-character-rick-sanchez-1/b1wdgejv8m?form_factor=mobile)
+[🔍 View PageSpeed Report](https://pagespeed.web.dev/analysis/https-resonant-genie-c13bf1-netlify-app-character-rick-sanchez-1/6i1ka5h9v2?form_factor=mobile)
 
 ---
 
